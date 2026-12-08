@@ -1,3 +1,8 @@
+> [!NOTE]
+> **项目说明与开源协议声明（MIT License）**
+> 本仓库（`zero-mistake`）是基于上游开源项目 [`kunchenguid/no-mistakes`](https://github.com/kunchenguid/no-mistakes) 整理的方便上手打包版，用于配合视频教程《像工程师一样维护项目》快速体验：在隔离 worktree 中进行跨模型独立对抗性 Review 与自动化验证网关（中文文档亦可直接查看 [README.zh-CN.md](./README.zh-CN.md)）。
+> 本仓库完整保留上游全部源码与原始 [LICENSE](./LICENSE)（MIT License, Copyright (c) 2026 Kun Chen），未对核心实现做功能修改，特此向原作者致谢。
+
 <h1 align="center"><code>git push no-mistakes</code></h1>
 <p align="center">
   <a href="https://github.com/kunchenguid/no-mistakes/actions/workflows/release.yml"
